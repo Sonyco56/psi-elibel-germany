@@ -59,7 +59,7 @@ const Hero = () => {
 
           <p className="text-primary-foreground/80 max-w-2xl mx-auto text-lg leading-relaxed pt-4">
             Acompañamiento psicológico con enfoques basados en evidencia. 
-            Especializada en terapias contextuales y atención integral.
+            Especializada en terapias contextuales y terapia de conducta.
           </p>
         </div>
       </div>

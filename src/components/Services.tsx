@@ -27,7 +27,7 @@ const Services = () => {
                 Acompañamiento Psicológico
               </h3>
               <p className="text-muted-foreground leading-relaxed text-center text-lg">
-                Sesiones terapéuticas individuales en modalidad virtual, diseñadas para acompañarte 
+                Sesiones individuales en modalidad virtual, diseñadas para acompañarte 
                 en tu proceso de crecimiento personal y bienestar emocional. Utilizando enfoques 
                 basados en evidencia como DBT y Terapia de Aceptación y Compromiso, te ayudo a 
                 desarrollar habilidades para vivir una vida con mayor sentido y equilibrio.

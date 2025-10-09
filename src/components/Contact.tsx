@@ -279,7 +279,7 @@ const Contact = () => {
                       name="mensaje"
                       value={formData.mensaje}
                       onChange={handleChange}
-                      placeholder="Cuéntame un poco sobre lo que te gustaría trabajar en terapia..."
+                      placeholder="Cuéntame un poco sobre lo que te gustaría trabajar en el proceso de acompañamiento..."
                       className="bg-background/50 border-border/50 focus:border-primary/50 resize-none"
                       rows={6}
                       required

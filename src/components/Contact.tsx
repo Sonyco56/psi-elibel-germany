@@ -177,7 +177,7 @@ const Contact = () => {
                     <a
                       href="https://www.instagram.com/elibelgermany?igsh=MXhlaG1ucmZ1eWliMw%3D%3D&utm_source=qr"
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="me"
                       className="p-3 bg-primary/10 rounded-full hover:bg-primary/20 transition-colors"
                       aria-label="Instagram"
                     >
@@ -186,7 +186,7 @@ const Contact = () => {
                     <a
                       href="https://www.linkedin.com/in/zahira-elibel-salas-germany-15772634a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="me"
                       className="p-3 bg-primary/10 rounded-full hover:bg-primary/20 transition-colors"
                       aria-label="LinkedIn"
                     >
@@ -195,7 +195,7 @@ const Contact = () => {
                     <a
                       href="https://www.tiktok.com/@elibelgermany11?_t=ZS-90EJYnM7yPC&_r=1"
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="me"
                       className="p-3 bg-primary/10 rounded-full hover:bg-primary/20 transition-colors"
                       aria-label="TikTok"
                     >

@@ -5,7 +5,7 @@ const Services = () => {
 
   return (
     <section id="servicios" className="py-20 gradient-subtle">
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto px-4">@ser
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
@@ -20,8 +20,10 @@ const Services = () => {
 
           <div className="max-w-2xl mx-auto">
             <Card className="p-10 shadow-strong border-0 gradient-card group cursor-pointer">
-              <div className="p-5 bg-primary/10 rounded-full w-fit mb-8 mx-auto group-hover:scale-110 transition-transform duration-300">
-                <Heart className="w-12 h-12 text-primary" />
+              <div className="p-5 bg-primary/10 rounded-full w-fit mb-8 mx-auto transition-all duration-300 hover:scale-110">
+                <Heart className="w-12 h-12 text-primary animate-heartbeat" style={{
+                  animation: 'heartbeat 2s ease-in-out infinite'
+                }} />
               </div>
               <h3 className="text-2xl font-bold text-foreground mb-4 text-center">
                 Acompañamiento Psicológico

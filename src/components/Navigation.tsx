@@ -20,7 +20,6 @@ const Navigation = () => {
     { label: "Sobre Mí", href: "#sobre-mi" },
     { label: "Formación", href: "#formacion" },
     { label: "Servicios", href: "#servicios" },
-    { label: "Experiencia", href: "#experiencia" },
     { label: "Contacto", href: "#contacto" },
   ];
 
